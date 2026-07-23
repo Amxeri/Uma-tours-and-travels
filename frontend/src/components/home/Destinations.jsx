@@ -1,7 +1,7 @@
-import goa from "../assets/images/goa.jpg";
-import kashmir from "../assets/images/kashmir.jpg";
-import dubai from "../assets/images/dubai.jpg";
-import thailand from "../assets/images/thailand.jpg";
+import goa from "../../assets/images/goa.jpg";
+import kashmir from "../../assets/images/kashmir.jpg";
+import dubai from "../../assets/images/dubai.jpg";
+import thailand from "../../assets/images/thailand.jpg";
 
 const destinations = [
   {
@@ -24,7 +24,9 @@ const destinations = [
 
 export default function Destinations() {
   return (
-    <section className="py-24 bg-gray-50">
+    <section 
+  data-aos="zoom-in"
+  className="py-24 ">
       <div className="max-w-7xl mx-auto px-6">
 
         <h2 className="text-4xl font-bold text-center text-blue-700">

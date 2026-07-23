@@ -5,7 +5,7 @@ from app import models
 from fastapi.staticfiles import StaticFiles
 import os
 
-from app.routers import auth, packages
+from app.routers import auth, packages, bookings, messages
 
 app = FastAPI()
 os.makedirs("uploads", exist_ok=True)
@@ -24,7 +24,8 @@ app.add_middleware(
 
 app.include_router(auth.router)
 app.include_router(packages.router)
-
+app.include_router(bookings.router)
+app.include_router(messages.router)
 @app.get("/")
 def root():
     return {"message": "API is running"}

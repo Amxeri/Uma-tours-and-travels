@@ -2,7 +2,7 @@ import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaWhatsapp } from "react-icons/
 
 export default function ContactSection() {
   return (
-    <section className="py-24 bg-gray-100">
+    <section data-aos="fade-up" className="py-24 bg-gray-50">
       <div className="max-w-7xl mx-auto px-6">
 
         <div className="text-center mb-14">

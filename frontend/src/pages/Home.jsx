@@ -1,12 +1,15 @@
-import Navbar from "../components/Navbar";
-import Hero from "../components/Hero";
-import Services from "../components/Services";
-import Destinations from "../components/Destinations";
-import FeaturedPackages from "../components/FeaturedPackages";
-import WhyChooseUs from "../components/WhyChooseUs";
-import Testimonials from "../components/Testimonials";
-import ContactSection from "../components/ContactSection";
-import Footer from "../components/Footer";
+import Navbar from "../components/layout/Navbar";
+import Hero from "../components/home/Hero";
+import Services from "../components/home/Services";
+import Destinations from "../components/home/Destinations";
+import FeaturedPackages from "../components/home/FeaturedPackages";
+import WhyChooseUs from "../components/home/WhyChooseUs";
+import Testimonials from "../components/home/Testimonials";
+import ContactSection from "../components/home/ContactSection";
+import Stats from "../components/home/Stats";
+import Footer from "../components/layout/Footer";
+
+
 export default function Home() {
   return (
     <>
@@ -16,9 +19,11 @@ export default function Home() {
       <Destinations />
       <FeaturedPackages />
       <WhyChooseUs />
+      <Stats />
       <Testimonials />
       <ContactSection />
       <Footer />
+      
     </>
   );
 }
